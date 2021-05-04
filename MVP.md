@@ -1,4 +1,4 @@
-1. New account creation, log in, log out, and guest/demo login
+**1. New account creation, log in, log out, and guest/demo login**
 * Users can signup for an account
 * Users can login and logout of their account
 * Users can login as a demo user
