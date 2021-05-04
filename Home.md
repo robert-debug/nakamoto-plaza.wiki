@@ -6,8 +6,10 @@ Nakamoto Plaza is a clone of [Coinbase](https://www.coinbase.com), an app that f
 [Nakamoto Plaza](https://github.com/robert-debug/nakamoto-plaza)
 
 ## Documentation
-[MVP](https://github.com/robert-debug/nakamoto-plaza/wiki/MVP)
-[FRONT END ROUTES](https://github.com/robert-debug/nakamoto-plaza/wiki/Front-End-Routes)
-[API ROUTES](https://github.com/robert-debug/nakamoto-plaza/wiki/API-Routes)
+* [MVP](https://github.com/robert-debug/nakamoto-plaza/wiki/MVP)
+* [FRONT END ROUTES](https://github.com/robert-debug/nakamoto-plaza/wiki/Front-End-Routes)
+* [API ROUTES](https://github.com/robert-debug/nakamoto-plaza/wiki/API-Routes)
+* [WIRE FRAMES](https://github.com/robert-debug/nakamoto-plaza/wiki/Wire-Frames)
+* [SCHEMA](https://github.com/robert-debug/nakamoto-plaza/wiki/Schema)
 
 
