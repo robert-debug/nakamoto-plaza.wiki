@@ -4,7 +4,7 @@
 ![Portfolio](https://github.com/robert-debug/nakamoto-plaza/blob/master/wire-frames/Portfolio.png)
 ![Individual Coin](https://github.com/robert-debug/nakamoto-plaza/blob/master/wire-frames/Individual%20Coin.png)
 ![Home](https://github.com/robert-debug/nakamoto-plaza/blob/master/wire-frames/Home.png)
-![Buy Sell Modal](https://github.com/robert-debug/nakamoto-plaza/blob/master/wire-frames/Buy:sell%20modal.png
+![Buy Sell Modal](https://github.com/robert-debug/nakamoto-plaza/blob/master/wire-frames/Buy:sell%20modal.png)
 
 
 
