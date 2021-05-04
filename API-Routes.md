@@ -16,12 +16,14 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ### VAULT
   - GET api/vault/user_id
+  - POST happens via user creation
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ### VAULT-COIN
   - GET api/vault-coins/user_id get all coins for user
   - GET api/vault-coins/coin_id get specific coin for user
+  - POST happens via transactions or transfers
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
@@ -32,12 +34,14 @@ This web app uses the following API routes to dynamically update the page to cre
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ### TRANSACTION
+  - POST api/transactions
   - GET api/transactions/user_id - gets all user transactions 
   - GET api/transactions/coin_id - gets all transactions for a coin
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ### TRANSFER
+  - POST api/transfers
   - GET api/transfers/user_id - gets all user transfers 
   - GET api/transfers/coin_id - gets all transfers for a coin
 
