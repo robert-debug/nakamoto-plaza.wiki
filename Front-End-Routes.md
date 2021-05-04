@@ -15,7 +15,7 @@ This page displays a signup form.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ## / (root, profile page)
-When logged in, this page displays the user's profile info, active tasks and projects.
+When logged in, this page displays the user's home page.
 
 When not logged in, this page redirects to the login page.
 
