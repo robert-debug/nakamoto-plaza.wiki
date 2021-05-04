@@ -7,4 +7,7 @@ Nakamoto Plaza is a clone of [Coinbase](https://www.coinbase.com), an app that f
 
 ## Documentation
 [MVP](https://github.com/robert-debug/nakamoto-plaza/wiki/MVP)
+[FRONT END ROUTES](https://github.com/robert-debug/nakamoto-plaza/wiki/Front-End-Routes)
+[API ROUTES](https://github.com/robert-debug/nakamoto-plaza/wiki/API-Routes)
+
 
