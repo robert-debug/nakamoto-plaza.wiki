@@ -23,7 +23,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ### VAULT-COIN
   - GET api/vault-coins/user_id get all coins for user
-  - GET api/vault-coins/coin_id get specific coin for user
+  - GET api/vault-coins/user_id/coins/coin_id get specific coin for user
   - PUT happens via transactions or transfers
   - POST happens via transactions or transfers
 
