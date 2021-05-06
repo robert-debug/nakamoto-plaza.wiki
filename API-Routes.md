@@ -38,14 +38,14 @@ This web app uses the following API routes to dynamically update the page to cre
 ### TRANSACTION
   - POST api/transactions
   - GET api/transactions/user_id - gets all user transactions 
-  - GET api/transactions/coin_id - gets all transactions for a coin
+  - GET api/transactions/user_id/coins/coin_id - gets all transactions for a coin
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ### TRANSFER
   - POST api/transfers
   - GET api/transfers/user_id - gets all user transfers 
-  - GET api/transfers/coin_id - gets all transfers for a coin
+  - GET api/transfers/user_id/coins/coin_id - gets all transfers for a coin
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
