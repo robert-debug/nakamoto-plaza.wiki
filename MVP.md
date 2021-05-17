@@ -1,5 +1,5 @@
 **1. New account creation, log in, log out, and guest/demo login**
-* Users can signup for an account
+* Users  can sign up for an account, which creates their user account, coin vault, and 0 balanced coin-vault joins to track simulated holdings.
 * Users can login and logout of their account
 * Users can login as a demo user
 * User must login to use features
@@ -20,7 +20,7 @@
 * User can click an amount to send to a user selected via their email address or username
 * User can click see a list of transfers to or from themselves
 
-## Bonus Features
+## Future Bonus Features
 5. Historical chart of USD value of Users wallet
 6. Users can search exchange rates between various crypto and fiat currencies
 7. Users can follow a selection currencies in a custom following chart
