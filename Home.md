@@ -1,6 +1,6 @@
 # Welcome to the Nakamoto Plaza wiki!
 
-Nakamoto Plaza is a clone of [Coinbase](https://www.coinbase.com. Nakamoto Plaza an app that allows users to view current and historical prices of crypto currencies and maintain a simulated coin vault where users buy, sell, send, and receive cryptocurrencies. 
+Nakamoto Plaza is a clone of [Coinbase](https://www.coinbase.com). Nakamoto Plaza an app that allows users to view current and historical prices of crypto currencies and maintain a simulated coin vault where users buy, sell, send, and receive cryptocurrencies. 
 
 ## Live Project
 [Nakamoto Plaza](https://github.com/robert-debug/nakamoto-plaza)
